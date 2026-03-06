@@ -1,0 +1,8 @@
+{
+  "name": "codi-e2e-test",
+  "version": "1.0.0",
+  "description": "Nur fuer automatisierte Codi-Tests.",
+  "scripts": {
+    "build": "echo 'No build step required for static HTML.'"
+  }
+}
